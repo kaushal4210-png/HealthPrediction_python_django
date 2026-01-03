@@ -1,0 +1,2 @@
+# HealthPrediction_python_django
+Health Prediction project
