@@ -3,6 +3,8 @@ import pandas as pd
 import os
 import joblib
 from . models import History
+import joblib
+
 
 path = os.path.dirname(__file__)
 model = joblib.load(open(os.path.join(path, 'best_model.pkl'), 'rb'))
